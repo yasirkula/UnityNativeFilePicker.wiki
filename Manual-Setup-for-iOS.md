@@ -1,5 +1,5 @@
 - after building the Unity project, open the Xcode project
-- add **MobileCoreServices.framework** to **Link Binary With Libraries** list in **Build Phases**
+- add **MobileCoreServices.framework** to **Link Binary With Libraries** list in **Build Phases** (on Unity 2019.3 or newer, you must add the framework to **UnityFramework** in **TARGETS** list)
 - enable **iCloud** in **Capabilities** and make sure that at least one of its *Services* is active
 
 ![iCloudCapability](https://github.com/yasirkula/UnityiOSFilePicker/blob/master/.github/screenshots/1.png)
